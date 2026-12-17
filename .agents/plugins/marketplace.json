@@ -71,6 +71,22 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "jv-fp-plugin",
+      "interface": {
+        "displayName": "JV FP"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/TheMisfit68/jv-fp-plugin.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
     }
   ]
 }
