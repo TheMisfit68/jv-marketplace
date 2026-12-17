@@ -80,7 +80,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/TheMisfit68/jv-fp-plugin.git",
-        "ref": "main"
+        "ref": "codex-compatible"
       },
       "policy": {
         "installation": "AVAILABLE",
